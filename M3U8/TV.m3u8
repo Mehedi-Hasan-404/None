@@ -831,68 +831,92 @@ https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 tvg-chno="192" tvg-id="Yes.Network.us2" tvg-name="YES Network" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30017_dark_360w_270h.png" group-title="TV",YES Network
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 
-#EXTINF:-1 tvg-chno="193" tvg-id="Soccer.Dummy.us" tvg-name="[Belgium Pro League] Anderlecht vs Sint-Truiden | BE (PLYFST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/6.png" group-title="Live Events",[Belgium Pro League] Anderlecht vs Sint-Truiden | BE (PLYFST)
+#EXTINF:-1 tvg-chno="193" tvg-id="Live.Event.us" tvg-name="[Asia AFC Champions League Elite] Al Nassr vs Al Wasl | DE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Asia AFC Champions League Elite] Al Nassr vs Al Wasl | DE (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1798380937&sig=eTz5axaP9HTKI6veonnV4gEPzxEDmuL3VNIIDP7nLdU&v=1798379137-4725
+https://hls.lshls.st/secure_hls.php?path=63adbc7962c412ee814438d257acede7%2Findex.m3u8&e=1798393496&sig=vptkd64k-aRSagtylwu7dHJmh070yDcEU3NsRrbyBDE&v=1798391696-6731
 
-#EXTINF:-1 tvg-chno="194" tvg-id="Live.Event.us" tvg-name="[England Premier League] Coventry City vs Chelsea | EN (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[England Premier League] Coventry City vs Chelsea | EN (PLYFST)
+#EXTINF:-1 tvg-chno="194" tvg-id="Soccer.Dummy.us" tvg-name="[Belgium Pro League] Gent vs Antwerp | BE (PLYFST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/6.png" group-title="Live Events",[Belgium Pro League] Gent vs Antwerp | BE (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1798380932&sig=JrmaPsryFhl4Dlmk5BkgqwfzTG7-ldUvCCwenh59c2U&v=1798379132-7230
+https://hls.lshls.st/secure_hls.php?path=c43f93e25cb602599a2ba9a5ed372394%2Findex.m3u8&e=1798393500&sig=Op5-56BWTglNe0BlsFUtdRJBSf6XG5HaQ1Fr78wao9s&v=1798391700-3268
 
-#EXTINF:-1 tvg-chno="195" tvg-id="Live.Event.us" tvg-name="[England Premier League] Coventry City vs Chelsea | ES (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[England Premier League] Coventry City vs Chelsea | ES (PLYFST)
+#EXTINF:-1 tvg-chno="195" tvg-id="Live.Event.us" tvg-name="[England Premier League] Manchester United vs Nottingham Forest | EN (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[England Premier League] Manchester United vs Nottingham Forest | EN (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1798380933&sig=rP6D5uRyP-34FAbXmuzuW6kZoZmWt4FdQCCQgQjFRm4&v=1798379133-3064
+https://hls.lshls.st/secure_hls.php?path=550c2debe1b5d60f7c00801422ff9c2e%2Findex.m3u8&e=1798393491&sig=5LnfOb3sJcYIfBnSREjwphdCPex-2a2ubA5pyRRW5lY&v=1798391691-2909
 
-#EXTINF:-1 tvg-chno="196" tvg-id="Live.Event.us" tvg-name="[England Premier League] Coventry City vs Chelsea | FR (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[England Premier League] Coventry City vs Chelsea | FR (PLYFST)
+#EXTINF:-1 tvg-chno="196" tvg-id="Live.Event.us" tvg-name="[England Premier League] Manchester United vs Nottingham Forest | ES (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[England Premier League] Manchester United vs Nottingham Forest | ES (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=c31eab77556044c97292125cfbfa2364%2Findex.m3u8&e=1798380935&sig=cxfumTChLY9fzTU-t3ivdPaFBS7QADEGAMLvj_rpbd0&v=1798379135-8106
+https://hls.lshls.st/secure_hls.php?path=f7f64d8fee34a109d4926c9fedc01dec%2Findex.m3u8&e=1798393493&sig=gsyq715sAB9k4iBkehzhJm-iOjCCELfQBENHUL7DdKM&v=1798391693-5656
 
-#EXTINF:-1 tvg-chno="197" tvg-id="Live.Event.us" tvg-name="[Germany DEL] Augsburger Panther vs Nurnberg Ice Tigers | DE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Germany DEL] Augsburger Panther vs Nurnberg Ice Tigers | DE (PLYFST)
+#EXTINF:-1 tvg-chno="197" tvg-id="Live.Event.us" tvg-name="[England Premier League] Manchester United vs Nottingham Forest | FR (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[England Premier League] Manchester United vs Nottingham Forest | FR (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=6488e829b2d71f9284ba6335d25ef31b%2Findex.m3u8&e=1798380945&sig=QAPvQEJnGZRo2ZHEUPOhsgz9QLpM2BcoZLDrF7ADCZI&v=1798379145-5129
+https://hls.lshls.st/secure_hls.php?path=c31eab77556044c97292125cfbfa2364%2Findex.m3u8&e=1798393495&sig=Ko5jrBvNnM0oTw5VET_MvQHDPhH7zLElcm_eKAkbVwI&v=1798391695-5232
 
-#EXTINF:-1 tvg-chno="198" tvg-id="Live.Event.us" tvg-name="[Germany DEL] Grizzly Wolfsburg vs Eisbaren Berlin | DE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Germany DEL] Grizzly Wolfsburg vs Eisbaren Berlin | DE (PLYFST)
+#EXTINF:-1 tvg-chno="198" tvg-id="Live.Event.us" tvg-name="[Germany DEL] Bremerhaven vs Iserlohn Roosters | DE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Germany DEL] Bremerhaven vs Iserlohn Roosters | DE (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=a6f0db1671277d037eda0ea8d39fd850%2Findex.m3u8&e=1798380944&sig=FSRPYSWvM7imhCTcemAkMC_KaqPKCHKUTAucyvprEHU&v=1798379144-9259
+https://hls.lshls.st/secure_hls.php?path=6488e829b2d71f9284ba6335d25ef31b%2Findex.m3u8&e=1798393513&sig=K71FBw8kymWVaArY2ZFexw-q2k5aPVghRQi433BvKwQ&v=1798391713-9634
 
-#EXTINF:-1 tvg-chno="199" tvg-id="Soccer.Dummy.us" tvg-name="[Scotland Scottish Premiership] Hearts vs Hibernian | EN (PLYFST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/45.png" group-title="Live Events",[Scotland Scottish Premiership] Hearts vs Hibernian | EN (PLYFST)
+#EXTINF:-1 tvg-chno="199" tvg-id="Live.Event.us" tvg-name="[Germany DEL] ERC Ingolstadt vs EHC Red Bull Munchen | DE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Germany DEL] ERC Ingolstadt vs EHC Red Bull Munchen | DE (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=1a4e64d8dc4457909cdb26dabbadae3a%2Findex.m3u8&e=1798380930&sig=nJ5SonE2-Que-vt1YxGZEwabsMZFkfRPXUi6bHbq90Q&v=1798379130-2761
+https://hls.lshls.st/secure_hls.php?path=a6f0db1671277d037eda0ea8d39fd850%2Findex.m3u8&e=1798393511&sig=7TZPvMt65QdE3fzu_EVh-i2Moxb_q462aYFMP8W6Mtw&v=1798391711-4611
 
-#EXTINF:-1 tvg-chno="200" tvg-id="Live.Event.us" tvg-name="[Sweden Hockeyallsvenskan] Nybro Vikings IF vs Visby/Roma HK | SE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Sweden Hockeyallsvenskan] Nybro Vikings IF vs Visby/Roma HK | SE (PLYFST)
+#EXTINF:-1 tvg-chno="200" tvg-id="Live.Event.us" tvg-name="[Germany DEL] Straubing Tigers vs Krefeld Pinguine | DE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Germany DEL] Straubing Tigers vs Krefeld Pinguine | DE (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=48822202a4a7e1ed0aeee4076609daa3%2Findex.m3u8&e=1798380939&sig=iY9H1lwOMeZSh8rYSlXrkFn5GpZnXB0NmS-xMf8hVxE&v=1798379139-4735
+https://hls.lshls.st/secure_hls.php?path=b8bf17e4e6ca1b4d1ba51d757263f07a%2Findex.m3u8&e=1798393509&sig=7okXId3l_rQZPHS2NTqWGvmNMtD1z8dTxM41olxlayQ&v=1798391709-9876
 
-#EXTINF:-1 tvg-chno="201" tvg-id="Live.Event.us" tvg-name="[Sweden Hockeyallsvenskan] Sodertalje SK vs Almtuna IS | SE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Sweden Hockeyallsvenskan] Sodertalje SK vs Almtuna IS | SE (PLYFST)
+#EXTINF:-1 tvg-chno="201" tvg-id="Soccer.Dummy.us" tvg-name="[Italy Serie B] Cesena vs Pisa | EN (PLYFST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/99.png" group-title="Live Events",[Italy Serie B] Cesena vs Pisa | EN (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=2ae8e5cf5abbaf50c533cdc6dbc7bba1%2Findex.m3u8&e=1798380940&sig=_bNbTYIv_KqgZJlQxEI8AVFnvNrz5Hukry6xDDqtbew&v=1798379140-3189
+https://hls.lshls.st/secure_hls.php?path=07ae5785d9f5ce3acbd1e831e4c023ec%2Findex.m3u8&e=1798393508&sig=WByqwZhpC6aHSKDmWY-4GEDy5fOHPIQIhf0hUQCqyTg&v=1798391708-6562
 
-#EXTINF:-1 tvg-chno="202" tvg-id="Live.Event.us" tvg-name="[Sweden Hockeyallsvenskan] Vasteras IK vs IK Oskarshamn | SE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Sweden Hockeyallsvenskan] Vasteras IK vs IK Oskarshamn | SE (PLYFST)
+#EXTINF:-1 tvg-chno="202" tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Primeira Liga] Santa Clara vs Estrela | PT (PLYFST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Portugal Primeira Liga] Santa Clara vs Estrela | PT (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=a75f0eef2e8b0b9094514379b1a8ca3a%2Findex.m3u8&e=1798380942&sig=j5pvT4zGfztV9c2BqUR47ZqK9VDvo42kEtrwW17qPO8&v=1798379142-1485
+https://hls.lshls.st/secure_hls.php?path=452e62197617eee2172de9c2a1c7e936%2Findex.m3u8&e=1798393498&sig=OVKInEsVsv-PqvYM8INbKmwJEiLtK2S7YUQY0FTMtyo&v=1798391698-9263
 
-#EXTINF:-1 tvg-chno="203" tvg-id="Live.Event.us" tvg-name="[United Rugby Championship] Zebre vs Benetton | EN (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[United Rugby Championship] Zebre vs Benetton | EN (PLYFST)
+#EXTINF:-1 tvg-chno="203" tvg-id="Live.Event.us" tvg-name="[Premiership Rugby] Leicester Tigers vs Bath | EN (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Premiership Rugby] Leicester Tigers vs Bath | EN (PLYFST)
 #EXTVLCOPT:http-referrer=https://exposestrat.com
 #EXTVLCOPT:http-origin=https://exposestrat.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
-https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1798380928&sig=Txc1N6axV7Yz37QpBC4ow8nce4SFiRw_Y8p8p4-Mnb8&v=1798379128-3060
+https://hls.lshls.st/secure_hls.php?path=a2eb767a63c0646e710447c54083b3e4%2Findex.m3u8&e=1798393490&sig=bKiHIJ9SemO_2KorT5kGJQ94Tsh8rw3Mhp6S9Tv6aqM&v=1798391690-8038
+
+#EXTINF:-1 tvg-chno="204" tvg-id="Live.Event.us" tvg-name="[Sweden Hockeyallsvenskan] AIK vs Leksands IF | SE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Sweden Hockeyallsvenskan] AIK vs Leksands IF | SE (PLYFST)
+#EXTVLCOPT:http-referrer=https://exposestrat.com
+#EXTVLCOPT:http-origin=https://exposestrat.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://hls.lshls.st/secure_hls.php?path=967ad451871741a480fac9595c942e5c%2Findex.m3u8&e=1798393506&sig=QTEhQTIMybfs2Qglag8_3seSp6jTTUpalhZYhrvKNGc&v=1798391706-3177
+
+#EXTINF:-1 tvg-chno="205" tvg-id="Live.Event.us" tvg-name="[Sweden Hockeyallsvenskan] Kalmar HC vs Vimmerby HC | SE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Sweden Hockeyallsvenskan] Kalmar HC vs Vimmerby HC | SE (PLYFST)
+#EXTVLCOPT:http-referrer=https://exposestrat.com
+#EXTVLCOPT:http-origin=https://exposestrat.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://hls.lshls.st/secure_hls.php?path=8d65b265d6acbfb47733821ee20bf170%2Findex.m3u8&e=1798393503&sig=wXbalOPg_clWKJ4-jKtsdRS-i2N65bpcFvh-o97g82c&v=1798391703-5718
+
+#EXTINF:-1 tvg-chno="206" tvg-id="Live.Event.us" tvg-name="[Sweden Hockeyallsvenskan] Modo Hockey vs Ostersunds IK | SE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Sweden Hockeyallsvenskan] Modo Hockey vs Ostersunds IK | SE (PLYFST)
+#EXTVLCOPT:http-referrer=https://exposestrat.com
+#EXTVLCOPT:http-origin=https://exposestrat.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://hls.lshls.st/secure_hls.php?path=98a19680cec78145d8ac25178dd87ff7%2Findex.m3u8&e=1798393504&sig=NlAfT5ERoMWuYxNaww1fkrS0xoJR7ORGExUFHjXOGls&v=1798391704-2133
+
+#EXTINF:-1 tvg-chno="207" tvg-id="Live.Event.us" tvg-name="[Sweden Hockeyallsvenskan] Mora IK vs BIK Karlskoga | SE (PLYFST)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Sweden Hockeyallsvenskan] Mora IK vs BIK Karlskoga | SE (PLYFST)
+#EXTVLCOPT:http-referrer=https://exposestrat.com
+#EXTVLCOPT:http-origin=https://exposestrat.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://hls.lshls.st/secure_hls.php?path=2ae8e5cf5abbaf50c533cdc6dbc7bba1%2Findex.m3u8&e=1798393501&sig=92DBBqjI_RD-Grpfv0L7B246kYL4LdGDe0-KRO9dy_E&v=1798391701-6033
